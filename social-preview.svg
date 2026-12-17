@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640">
+  <title>Pleccative — Three signs. One precise boundary.</title>
+  <desc>An explicit three-sign algebra with non-associative addition, distributive multiplication, and an exact three-term associativity criterion.</desc>
+  <defs>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#efede5" stroke-width="1"/></pattern>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#365d94"/></marker>
+  </defs>
+  <rect width="1280" height="640" fill="#f5f3ec"/>
+  <rect width="1280" height="640" fill="url(#grid)"/>
+  <g font-family="Inter,Arial,sans-serif">
+    <text x="66" y="50" fill="#c84d32" font-size="15" font-weight="800" letter-spacing="2">PLECCATIVE / MATHEMATICAL RESEARCH</text>
+    <path d="M66 68H1214" stroke="#182427"/>
+    <text x="66" y="166" fill="#182427" font-family="Georgia,serif" font-size="76" font-weight="bold">Three signs.</text>
+    <text x="66" y="220" fill="#c84d32" font-family="Georgia,serif" font-size="49" font-style="italic">One precise boundary.</text>
+    <text x="68" y="254" fill="#365d94" font-size="13" font-weight="800" letter-spacing="1.4">AN EXPLICIT THREE-SIGN ALGEBRA</text>
+    <text x="68" y="296" fill="#182427" font-size="21">Commutative non-associative addition.</text>
+    <text x="68" y="327" fill="#182427" font-size="21">Commutative multiplication. Distributive laws.</text>
+    <path d="M68 354H560" stroke="#c9cec6"/>
+    <g fill="#faf9f4" stroke="#9aa59d">
+      <rect x="68" y="372" width="112" height="30" rx="3"/>
+      <rect x="190" y="372" width="78" height="30" rx="3"/>
+      <rect x="278" y="372" width="116" height="30" rx="3"/>
+      <rect x="404" y="372" width="94" height="30" rx="3"/>
+    </g>
+    <g fill="#66716e" font-size="11" font-weight="800" text-anchor="middle">
+      <text x="124" y="392">DEFINITION</text><text x="229" y="392">PROOF</text><text x="336" y="392">PYTHON TESTS</text><text x="451" y="392">EXPLORER</text>
+    </g>
+  </g>
+  <rect x="650" y="94" width="564" height="351" rx="5" fill="#ebe8de" stroke="#c9cec6"/>
+  <circle cx="930" cy="254" r="116" fill="none" stroke="#b9c1b8" stroke-width="2"/>
+  <g fill="none" stroke="#365d94" stroke-width="3" marker-end="url(#arrow)">
+    <path d="M930 138L1028 309"/><path d="M1028 309H832"/><path d="M832 309L930 138"/>
+  </g>
+  <g fill="#f5f3ec" stroke-width="3">
+    <circle cx="930" cy="138" r="34" stroke="#c84d32"/>
+    <circle cx="1030" cy="311" r="34" stroke="#365d94"/>
+    <circle cx="830" cy="311" r="34" stroke="#216b55"/>
+  </g>
+  <g fill="#182427" font-family="Georgia,serif" font-size="39" font-weight="bold" text-anchor="middle">
+    <text x="930" y="151">+</text><text x="1030" y="324">−</text><text x="830" y="324">|</text>
+  </g>
+  <g font-family="Inter,Arial,sans-serif" text-anchor="middle">
+    <text x="930" y="264" font-size="17" font-weight="800" fill="#66716e">C₃</text>
+    <text x="1058" y="227" fill="#c84d32" font-size="13" font-weight="800">× −</text>
+    <text x="930" y="405" fill="#66716e" font-size="11" font-weight="800" letter-spacing="1.1">CYCLIC SIGN MULTIPLICATION</text>
+  </g>
+  <rect x="650" y="464" width="564" height="104" rx="4" fill="#182427"/>
+  <g font-family="Inter,Arial,sans-serif">
+    <text x="676" y="491" fill="#e8a48e" font-size="12" font-weight="800" letter-spacing=".5">THREE DISTINCT SIGNS · ORDERED MAGNITUDES a, b, c</text>
+    <text x="676" y="540" fill="#fffdf5" font-family="Georgia,serif" font-size="34" font-weight="bold">Associativity  ⇔  b ≥ a + c</text>
+  </g>
+  <path d="M66 600H1214" stroke="#182427"/>
+  <g font-family="Inter,Arial,sans-serif">
+    <text x="68" y="625" fill="#66716e" font-size="12" font-weight="800" letter-spacing=".8">A REPRODUCIBLE ALGEBRAIC MODEL</text>
+    <text x="700" y="625" fill="#182427" font-size="14" font-weight="800">N = 8 · 504 associative all-three-sign triples</text>
+  </g>
+</svg>
