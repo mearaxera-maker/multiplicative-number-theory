@@ -6,7 +6,9 @@ Pleccative is an explicitly defined algebraic model built from a cyclic group of
 
 The central question is no longer merely *whether* associativity fails. We now have an exact answer to **when it fails**.
 
-[**Open the interactive explorer →**](index.html) · [Read the v1.0 specification](docs/PLECCATIVE_NUMBER_THEORY_V1.md) · [Read the associativity proof](research/ASSOCIATIVITY_CLASSIFICATION.md)
+[**Open the research site →**](index.html) · [Explore the model](model.html) · [Read the theorem](theorem.html) · [Try worked examples](examples.html)
+
+The site now has dedicated pages for the [model](model.html), [theorem](theorem.html), [worked examples](examples.html), [computational evidence](evidence.html), [related literature](related-work.html), [formalization plan](formalization.html), and [FAQ](faq.html).
 
 ---
 
@@ -52,7 +54,12 @@ The formula is a mathematical consequence of the classification theorem. The Pyt
 
 | Start here | What you will find |
 |---|---|
-| [Interactive explorer](index.html) | Live operations, two bracketings, a selectable associativity heatmap |
+| [Research site](index.html) | Landing page, live operations, theorem overview and navigation |
+| [Model page](model.html) | Definitions and the two operations |
+| [Theorem page](theorem.html) | Necessary-and-sufficient associativity criterion |
+| [Worked examples](examples.html) | Step-by-step arithmetic and boundary cases |
+| [Evidence page](evidence.html) | Computational checks and reproducibility |
+| [FAQ](faq.html) | Direct reader questions |
 | [v1.0 specification](docs/PLECCATIVE_NUMBER_THEORY_V1.md) | Carrier, notation, operations, algebraic laws and terminology |
 | [Associativity classification](research/ASSOCIATIVITY_CLASSIFICATION.md) | The iff theorem, proof, and closed-form counts |
 | [Computational results](pleccative_results.md) | Exact bounded checks, counterexamples and reproducibility |
