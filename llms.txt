@@ -1,0 +1,35 @@
+# Pleccative Number Theory
+
+> An explicit three-sign algebra with commutative non-associative addition and distributive commutative multiplication.
+
+This project defines a carrier {0} ⊔ (C₃ × ℕ₊), a cyclic three-sign multiplication, and dominant-magnitude addition. It is not a classical semiring, ring or field. Its operations satisfy the displayed axioms of the additively non-associative semiring ( +-NA semiring ) class discussed in the related-work page.
+
+## Main result
+
+For x=s[a], y=t[b], z=u[c] with three pairwise distinct signs in that order:
+
+(x ⊕ y) ⊕ z = x ⊕ (y ⊕ z) iff b ≥ a + c.
+
+Triples with zero or at most two distinct nonzero signs always associate.
+
+## Primary pages
+- [Home](https://mearaxera-maker.github.io/multiplicative-number-theory/)
+- [Model](https://mearaxera-maker.github.io/multiplicative-number-theory/model.html)
+- [Associativity theorem](https://mearaxera-maker.github.io/multiplicative-number-theory/theorem.html)
+- [Worked examples](https://mearaxera-maker.github.io/multiplicative-number-theory/examples.html)
+- [Computational evidence](https://mearaxera-maker.github.io/multiplicative-number-theory/evidence.html)
+- [Related work](https://mearaxera-maker.github.io/multiplicative-number-theory/related-work.html)
+- [Formalization roadmap](https://mearaxera-maker.github.io/multiplicative-number-theory/formalization.html)
+- [FAQ](https://mearaxera-maker.github.io/multiplicative-number-theory/faq.html)
+
+## Repository resources
+- Specification: docs/PLECCATIVE_NUMBER_THEORY_V1.md
+- Associativity proof: research/ASSOCIATIVITY_CLASSIFICATION.md
+- Related-work references: docs/RELATED_WORK.md
+- Python implementation: pleccative_sandbox.py
+- Tests: tests/test_pleccative.py
+- Research roadmap: ROADMAP.md
+
+## Evidence policy
+
+Distinguish mathematical proofs from bounded computation and machine-checked proofs. The associativity classification is a written proof; a Lean 4 formalization is planned but not yet present. Search visibility or model ingestion is not guaranteed by this file.
