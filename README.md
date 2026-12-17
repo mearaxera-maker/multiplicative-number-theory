@@ -1,6 +1,6 @@
 # Pleccative Number Theory
 
-### A three-sign algebra where addition distributes — but does not associate.
+### A three-sign algebra with non-associative addition and distributive multiplication.
 
 Pleccative is an explicitly defined algebraic model built from a cyclic group of three sign labels and positive-integer magnitudes. Its addition is commutative but non-associative. Its multiplication is a commutative monoid operation that distributes over addition.
 
