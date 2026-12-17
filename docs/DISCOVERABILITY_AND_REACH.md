@@ -226,3 +226,21 @@ Review the search terms after enough impressions accumulate. Do not rewrite page
 **After deployment:** configure Search Console and Bing Webmaster Tools, submit the sitemap, and make the deliberate crawler-policy choice.
 
 **Once the theorem and paper are mature:** publish a citable research note and connect the software release to a DOI.
+
+
+## 11. Implementation status
+
+The following discovery infrastructure is now present on the review branch:
+
+- Dedicated static pages: model, theorem, examples, evidence, related work, formalization, and FAQ.
+- Shared mobile-responsive styles in `site.css`.
+- A custom three-sign SVG favicon.
+- A 1280×640 social-preview artwork source in `social-preview.svg`; a 1280×640 PNG export is also available in the project handoff.
+- `sitemap.xml` listing the public page URLs.
+- `robots.txt` allowing general crawlers and explicitly allowing `OAI-SearchBot`.
+- `llms.txt` providing a compact, linked project description. This is an optional, emerging convention, not a guarantee that any AI system will ingest or cite the site.
+- A GitHub Actions deployment workflow at `.github/workflows/pages.yml`. It builds the social preview PNG from the SVG and deploys the static files when changes reach `main`.
+
+**Still requires repository-owner action:** select **Settings → Pages → Build and deployment → Source → GitHub Actions**. The workflow is in the branch but does not publish the site until this setting is selected and the branch is merged. The repository's own social preview image must also be uploaded separately under **Settings → Social preview**; GitHub's settings UI accepts PNG, JPG or GIF, not SVG.
+
+After the site is live, verify ownership in Search Console and Bing Webmaster Tools, submit the sitemap, and inspect actual query reports. Do not infer indexing or traffic merely from the presence of the files. The `OAI-SearchBot` rule permits crawling for ChatGPT Search; it does not guarantee appearance. No separate `GPTBot` policy is declared here.
