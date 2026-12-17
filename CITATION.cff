@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this software or its mathematical specification, please cite this repository."
+title: "Pleccative Number Theory: An Explicit Three-Sign Algebraic Model"
+type: software
+authors:
+  - name: "mearaxera-maker"
+version: "1.0.0"
+date-released: 2026-12-17
+url: "https://github.com/mearaxera-maker/multiplicative-number-theory"
+abstract: >-
+  An explicitly defined algebraic model pairing three cyclic sign labels
+  with positive integer magnitudes. Addition is commutative but
+  non-associative; multiplication is a commutative monoid operation and
+  distributes over addition. The repository contains the definition,
+  proofs, bounded computational checks, an interactive explorer, and
+  open research directions.
+keywords:
+  - algebra
+  - non-associative algebra
+  - distributivity
+  - finite computation
+  - formalization
