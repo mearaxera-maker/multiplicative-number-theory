@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="title">
+  <title id="title">Pleccative three-sign mark</title>
+  <rect width="64" height="64" rx="13" fill="#f5f3ec"/>
+  <circle cx="32" cy="32" r="23" fill="none" stroke="#365d94" stroke-width="2.2"/>
+  <path d="M32 9 A23 23 0 0 1 52 43" fill="none" stroke="#365d94" stroke-width="2.2" stroke-linecap="round"/>
+  <path d="M52 43 A23 23 0 0 1 12 43" fill="none" stroke="#365d94" stroke-width="2.2" stroke-linecap="round"/>
+  <path d="M12 43 A23 23 0 0 1 32 9" fill="none" stroke="#365d94" stroke-width="2.2" stroke-linecap="round"/>
+  <circle cx="32" cy="9" r="6.2" fill="#c84d32"/>
+  <circle cx="52" cy="43" r="6.2" fill="#c84d32"/>
+  <circle cx="12" cy="43" r="6.2" fill="#c84d32"/>
+  <g fill="#182427" font-family="Georgia,serif" font-size="9" font-weight="700" text-anchor="middle" dominant-baseline="central">
+    <text x="32" y="9">+</text><text x="52" y="43">−</text><text x="12" y="43">|</text>
+  </g>
+</svg>
