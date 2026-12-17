@@ -145,7 +145,13 @@ The explicit model has:
 - nonunique additive inverses and failed additive cancellation;
 - no zero divisors.
 
-“Commutative distributive magma-semiring” is the label in the v1.0 specification, but **magma-semiring is not a universally standardized name**. Because classical semiring axioms ordinarily include associative addition, readers should not infer those axioms from that label. In this report, “distributive magma with a multiplicative monoid” describes the stated laws without that ambiguity. It is not a field, ring, or integral domain in the usual ring-theoretic sense; the missing additive associativity already rules those out.
+The structure is not a classical semiring, ring, or field because its addition is not associative. However, there is established terminology for this broader kind of object.
+
+Dawood and Megahed (2023), in Definition 2.9 of their paper on interval automatic differentiation, define an **additively non-associative semiring** (abbreviated `+-NA semiring`). Their displayed conditions require a multiplicative monoid, left and right distributivity, an absorbing zero for multiplication, and a commutative non-associative addition with identity zero. The Pleccative operations satisfy those conditions. The paper's own interval-differentiation construction is a different algebra; the relevant point here is its general Definition 2.9, not an identity of the two models.
+
+The structure also fits the broad label **distributive magma** used by López-Permouth and Rowen (2018) for sets with two operations where one distributes over the other. “Commutative distributive magma-semiring” remains an informal project label, not a standard name. See the [related-work note](RELATED_WORK.md) for citations and scope.
+
+It is not a field, ring, or classical semiring in the usual associative-addition sense.
 
 ## 6. Formalization notes
 
@@ -155,7 +161,7 @@ The construction is an explicit model of the stated definitions, so those defini
 
 ## 7. Prior-art note
 
-A repository search for the exact phrase “Pleccative Number Theory” returned no matching repositories at the time this project was prepared. A broader search for “multiplicative number theory” surfaced adjacent projects, including a Lean manuscript concerning analytic and multiplicative number theory and a Python project exploring additive and multiplicative number theory. Those searches are useful for orientation only: repository search is incomplete and does not establish mathematical originality. Any novelty claim would require a proper literature review.
+An initial literature scan identified established classes relevant to the model: the additively non-associative semiring class defined by Dawood and Megahed (2023), and the broader “distributive magma” terminology used by López-Permouth and Rowen (2018). These sources establish that the general combination of non-associative addition and distributive multiplication is not itself unprecedented. They do not, from the material compared so far, identify the exact Pleccative carrier, dominant-magnitude operation, or the position-sensitive criterion proved in this project. That narrower novelty question remains open and requires a systematic literature review. See [RELATED_WORK.md](RELATED_WORK.md).
 
 ## 8. Open questions and ways to contribute
 
