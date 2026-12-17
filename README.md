@@ -29,7 +29,9 @@ The operation rules are compact:
 - **Dominant-magnitude addition:** equal signs add magnitudes; distinct signs cancel by subtracting the smaller magnitude from the larger.
 - **Cyclic multiplication:** signs multiply in C₃, magnitudes multiply in the positive integers.
 
-The result is a deliberately non-classical combination: addition is not associative, but multiplication remains associative and distributes over it. This is **not** a ring, field, or standard semiring.
+The result is a deliberately non-classical combination: addition is not associative, but multiplication remains associative and distributes over it. It is not a classical ring, field, or ordinary semiring.
+
+**Classification matters:** Dawood and Megahed (2023, Definition 2.9) define an *additively non-associative semiring* (`+-NA semiring`) using the same broad package of laws: multiplicative monoid, bilateral distributivity, absorbing zero, and commutative non-associative addition with identity. Pleccative satisfies those displayed conditions. It is also a **distributive magma** in the broad sense used by López-Permouth and Rowen (2018). The particular three-sign construction and its associativity theorem are the focus here; see the [related-work note](docs/RELATED_WORK.md).
 
 ## Exact counts, not just a single example
 
@@ -56,6 +58,8 @@ The formula is a mathematical consequence of the classification theorem. The Pyt
 | [Computational results](pleccative_results.md) | Exact bounded checks, counterexamples and reproducibility |
 | [Python sandbox](pleccative_sandbox.py) | Dependency-free reference implementation and exhaustive checker |
 | [Regression tests](tests/test_pleccative.py) | Tests for the operations and associativity criterion |
+| [Related work](docs/RELATED_WORK.md) | Established terminology and the current novelty boundary |
+| [Discoverability plan](docs/DISCOVERABILITY_AND_REACH.md) | Search intent, metadata and ways to reach relevant readers |
 | [Research roadmap](ROADMAP.md) | Completed work and the next proof-assistant milestone |
 | [Contribution guide](CONTRIBUTING.md) | How to submit evidence, counterexamples and proofs |
 
@@ -82,7 +86,7 @@ A finite pass is evidence only for the tested range. A finite counterexample can
 | Executable reference implementation | Available |
 | Regression suite | Available; finite implementation checks |
 | Lean / proof-assistant formalization | Next major milestone |
-| Related-work and novelty review | Open |
+| Initial related-work scan | Completed; wider literature review remains open |
 
 ## Scope and intellectual honesty
 
