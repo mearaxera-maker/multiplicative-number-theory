@@ -90,7 +90,7 @@
     .sign-caption { margin: 2px 0 0; color: var(--muted); text-align: center; font-size: .78rem; }
     .controls { display: flex; flex-wrap: wrap; gap: 12px; align-items: end; }
     .control { display: grid; gap: 6px; min-width: 125px; flex: 1; }
-    .control label, .small-label { color: var(--muted); font-size: .74rem; font-weight: 800; }
+    .control label, .control-label, .small-label { color: var(--muted); font-size: .74rem; font-weight: 800; }
     select { width: 100%; padding: 10px 11px; }
     .segmented { display: inline-flex; gap: 4px; padding: 3px; border: 1px solid var(--line-dark); border-radius: 3px; background: var(--paper-deep); }
     .segmented button { padding: 7px 13px; border: 0; border-radius: 2px; background: transparent; cursor: pointer; font-weight: 700; }
@@ -189,7 +189,7 @@
       <div>
         <div class="eyebrow">An explicit algebraic model · v1.0</div>
         <h1 id="page-title">Three signs.<br>One <em>strange</em><br>arithmetic.</h1>
-        <p class="hero-copy">A compact algebra where unlike signs cancel by magnitude, multiplication follows a three-cycle, and distributivity survives even though addition does not associate.</p>
+        <p class="hero-copy">A compact algebra where unlike signs cancel by magnitude and multiplication follows a three-cycle. Multiplication distributes over addition, even though addition does not associate.</p>
         <div class="hero-links">
           <a href="#explore">Enter the explorer ↓</a>
           <a href="research/ASSOCIATIVITY_CLASSIFICATION.md">Read the theorem ↗</a>
@@ -260,7 +260,7 @@
           <h3 id="calc-title">Operation playground</h3>
           <p class="sub">Change the operation or either operand. Results update immediately.</p>
           <div class="controls">
-            <div class="control" style="max-width:170px"><label for="operation">Operation</label><div class="segmented" id="operation" role="group" aria-label="Choose an operation"><button type="button" data-op="add" aria-pressed="true">Add ⊕</button><button type="button" data-op="mul" aria-pressed="false">Multiply ×</button></div></div>
+            <div class="control" style="max-width:170px"><span class="control-label" id="operation-label">Operation</span><div class="segmented" id="operation" role="group" aria-labelledby="operation-label"<button type="button" data-op="add" aria-pressed="true">Add ⊕</button><button type="button" data-op="mul" aria-pressed="false">Multiply ×</button></div></div>
             <div class="control"><label for="operand-a">First element</label><select id="operand-a"></select></div>
             <div class="control"><label for="operand-b">Second element</label><select id="operand-b"></select></div>
           </div>
