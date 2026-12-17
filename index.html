@@ -4,15 +4,15 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#f5f3ec">
-  <meta name="description" content="Explore Pleccative Number Theory: an explicit three-sign algebra where addition is commutative but non-associative, while multiplication distributes over addition.">
-  <meta name="keywords" content="Pleccative Number Theory, non-associative algebra, distributive magma, cyclic group, associativity theorem, algebra explorer">
+  <meta name="description" content="Pleccative is a three-sign algebra with commutative non-associative addition and distributive multiplication. Explore its exact associativity theorem, related algebraic classes, and reproducible Python tests.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Pleccative — Three signs. One strange arithmetic.">
-  <meta property="og:description" content="An interactive research note on a three-sign algebra, its exact associativity criterion, and reproducible computation.">
+  <meta property="og:description" content="A concrete additively non-associative semiring model: three cyclic signs, dominant-magnitude addition, and an exact associativity criterion.">
   <meta property="og:url" content="https://github.com/mearaxera-maker/multiplicative-number-theory">
   <meta property="og:site_name" content="Pleccative Number Theory">
   <meta name="twitter:card" content="summary">
-  <title>Pleccative — Three signs. One strange arithmetic.</title>
+  <title>Pleccative Number Theory | Three-Sign Non-Associative Algebra</title>
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -21,7 +21,7 @@
     "description": "An explicit three-sign algebraic model with commutative non-associative addition and distributive commutative multiplication.",
     "codeRepository": "https://github.com/mearaxera-maker/multiplicative-number-theory",
     "programmingLanguage": ["Python", "JavaScript", "HTML"],
-    "keywords": ["algebra", "non-associative algebra", "distributivity", "cyclic group", "mathematical research"]
+    "keywords": ["additively non-associative semiring", "distributive magma", "non-associative algebra", "cyclic group", "mathematical research"]
   }
   </script>
   <style>
@@ -134,6 +134,10 @@
     .proof-equation { color: var(--accent); font: 500 clamp(1.5rem, 3vw, 2.2rem)/1.3 var(--display); }
     .proof-band p { margin: 0; color: var(--muted); font-size: .9rem; }
     .resource-list { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); column-gap: 36px; }
+    .faq-grid { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); column-gap: clamp(24px, 5vw, 58px); }
+    .faq-item { padding: 17px 0 18px; border-top: 1px solid var(--line-dark); }
+    .faq-item h3 { margin: 0 0 7px; font: 500 1.2rem/1.25 var(--display); }
+    .faq-item p { margin: 0; color: var(--muted); font-size: .86rem; }
     .resource { display: flex; justify-content: space-between; gap: 14px; padding: 14px 0; border-top: 1px solid var(--line); text-decoration: none; }
     .resource strong { color: var(--ink); font-size: .86rem; }
     .resource span { color: var(--muted); font-size: .74rem; }
@@ -164,7 +168,7 @@
       .assoc-detail, .proof-band { grid-template-columns: 1fr; }
       .cycle-panel { grid-template-columns: 1fr; }
       .cycle-panel .sign-graphic { grid-row: auto; max-width: 265px; }
-      .resource-list { grid-template-columns: 1fr; }
+      .resource-list, .faq-grid { grid-template-columns: 1fr; }
       .footer { flex-direction: column; }
     }
     @media (prefers-reduced-motion: reduce) {
@@ -182,6 +186,7 @@
         <a href="#explore">EXPLORE</a>
         <a href="#associativity">THE THEOREM</a>
         <a href="#research">RESEARCH</a>
+        <a href="#faq">FAQ</a>
       </nav>
     </header>
 
@@ -189,7 +194,7 @@
       <div>
         <div class="eyebrow">An explicit algebraic model · v1.0</div>
         <h1 id="page-title">Three signs.<br>One <em>strange</em><br>arithmetic.</h1>
-        <p class="hero-copy">A compact algebra where unlike signs cancel by magnitude and multiplication follows a three-cycle. Multiplication distributes over addition, even though addition does not associate.</p>
+        <p class="hero-copy">A concrete three-sign algebra with commutative non-associative addition and distributive commutative multiplication. Unlike signs cancel by magnitude; multiplication follows a three-cycle.</p>
         <div class="hero-links">
           <a href="#explore">Enter the explorer ↓</a>
           <a href="research/ASSOCIATIVITY_CLASSIFICATION.md">Read the theorem ↗</a>
@@ -231,7 +236,7 @@
       </div>
       <div class="proof-band">
         <div class="proof-equation">P = {0} ⊔ (C₃ × ℕ₊)</div>
-        <p><strong>Addition:</strong> same signs add magnitudes. Different signs cancel the smaller magnitude against the larger; the larger magnitude keeps its sign. <strong>Multiplication:</strong> multiply signs in C₃ and magnitudes in the positive integers. Zero is the additive identity and absorbs multiplication.</p>
+        <p><strong>Addition:</strong> same signs add magnitudes. Different signs cancel the smaller magnitude against the larger; the larger magnitude keeps its sign. <strong>Multiplication:</strong> multiply signs in C₃ and magnitudes in the positive integers. Zero is the additive identity and absorbs multiplication. The laws place this model in the additively non-associative semiring class (“+-NA semiring”) defined by Dawood and Megahed (2023).</p>
       </div>
     </section>
 
@@ -260,7 +265,7 @@
           <h3 id="calc-title">Operation playground</h3>
           <p class="sub">Change the operation or either operand. Results update immediately.</p>
           <div class="controls">
-            <div class="control" style="max-width:170px"><span class="control-label" id="operation-label">Operation</span><div class="segmented" id="operation" role="group" aria-labelledby="operation-label"<button type="button" data-op="add" aria-pressed="true">Add ⊕</button><button type="button" data-op="mul" aria-pressed="false">Multiply ×</button></div></div>
+            <div class="control" style="max-width:170px"><span class="control-label" id="operation-label">Operation</span><div class="segmented" id="operation" role="group" aria-labelledby="operation-label"><button type="button" data-op="add" aria-pressed="true">Add ⊕</button><button type="button" data-op="mul" aria-pressed="false">Multiply ×</button></div></div>
             <div class="control"><label for="operand-a">First element</label><select id="operand-a"></select></div>
             <div class="control"><label for="operand-b">Second element</label><select id="operand-b"></select></div>
           </div>
@@ -302,7 +307,7 @@
     <section class="section" id="research" aria-labelledby="research-title">
       <div class="section-head">
         <div class="section-index">04 /</div>
-        <div><h2 id="research-title">The research record.</h2><p class="section-intro">Definitions, proofs, and computation should be easy to inspect independently. The next major step is a machine-checked formalization.</p></div>
+        <div><h2 id="research-title">The research record.</h2><p class="section-intro">Definitions, proofs, and computation should be easy to inspect independently. The next major step is a machine-checked formalization and a wider comparison with existing algebraic literature.</p></div>
       </div>
       <div class="resource-list">
         <a class="resource" href="docs/PLECCATIVE_NUMBER_THEORY_V1.md"><div><strong>v1.0 specification</strong><br><span>Carrier, operations and algebraic laws</span></div><span>01 ↗</span></a>
@@ -311,9 +316,26 @@
         <a class="resource" href="pleccative_sandbox.py"><div><strong>Python reference model</strong><br><span>Executable operation definitions</span></div><span>04 ↗</span></a>
         <a class="resource" href="tests/test_pleccative.py"><div><strong>Regression tests</strong><br><span>Checks for laws and theorem boundaries</span></div><span>05 ↗</span></a>
         <a class="resource" href="ROADMAP.md"><div><strong>Research roadmap</strong><br><span>Formalization and open questions</span></div><span>06 ↗</span></a>
+        <a class="resource" href="docs/RELATED_WORK.md"><div><strong>Related algebraic work</strong><br><span>+-NA semirings and distributive magmas</span></div><span>07 ↗</span></a>
+        <a class="resource" href="docs/DISCOVERABILITY_AND_REACH.md"><div><strong>Discoverability plan</strong><br><span>Search intent and project visibility</span></div><span>08 ↗</span></a>
       </div>
     </section>
 
+
+    <section class="section" id="faq" aria-labelledby="faq-title">
+      <div class="section-head">
+        <div class="section-index">05 /</div>
+        <div><h2 id="faq-title">Questions a first-time reader might ask.</h2><p class="section-intro">Short answers first; the linked specification and proof provide the full detail.</p></div>
+      </div>
+      <div class="faq-grid">
+        <article class="faq-item"><h3>What is Pleccative?</h3><p>An explicit algebraic model whose nonzero elements pair one of three cyclic sign labels with a positive integer magnitude.</p></article>
+        <article class="faq-item"><h3>Is Pleccative a semiring?</h3><p>Not a classical semiring, because addition is not associative. Its operations satisfy the displayed axioms of the additively non-associative semiring class (“+-NA semiring”) defined by Dawood and Megahed (2023).</p></article>
+        <article class="faq-item"><h3>Can multiplication distribute over non-associative addition?</h3><p>Yes. In this model, multiplying by a fixed nonzero element permutes the three signs and scales magnitudes while preserving the branches of the addition rule.</p></article>
+        <article class="faq-item"><h3>When do the two three-term bracketings agree?</h3><p>For three distinct signs in a fixed order, exactly when the middle magnitude is at least the sum of the two outer magnitudes: b ≥ a + c.</p></article>
+        <article class="faq-item"><h3>Are +, −, and | ordinary integer signs?</h3><p>No. They label the three elements of a cyclic group of order three. Their multiplication follows the cycle.</p></article>
+        <article class="faq-item"><h3>Has the construction been proved new?</h3><p>No. The specific carrier, operation rule and associativity criterion are under investigation; a systematic literature review is still required before any novelty claim.</p></article>
+      </div>
+    </section>
     <footer class="footer">
       <div><strong>PLECCATIVE NUMBER THEORY</strong><br>Explicit model · v1.0 · research in progress</div>
       <div><a href="https://github.com/mearaxera-maker/multiplicative-number-theory">Source repository ↗</a><br>Define precisely. Test exhaustively. Prove generally.</div>
