@@ -154,3 +154,35 @@ python3 pleccative_sandbox.py --max-mag 8
 ```
 
 Increase `--max-mag` to expand the finite check. The number of ordered quadruples grows as `(1+3N)^4`, so medial-law enumeration becomes the expensive part. A counterexample remains a global disproof; a pass at a finite bound is never a global proof.
+
+
+## 9. General associativity theorem and exact counts
+
+The complete three-term classification is stated and proved in [research/ASSOCIATIVITY_CLASSIFICATION.md](research/ASSOCIATIVITY_CLASSIFICATION.md).
+
+For three nonzero elements with pairwise distinct signs, in their given order, x = s[a], y = t[b], and z = u[c], the criterion is:
+
+**(x ⊕ y) ⊕ z = x ⊕ (y ⊕ z) if and only if b ≥ a + c.**
+
+Triples containing zero or using at most two distinct nonzero signs always associate.
+
+For a positive integer magnitude bound N:
+- Ordered triples in the full universe: (3N + 1)³.
+- Ordered triples using all three signs: 6N³.
+- Associative triples using all three signs: N³ − N.
+- Non-associative triples in total: 5N³ + N.
+- Associative triples in total: (3N + 1)³ − (5N³ + N).
+
+At N = 8, these yield 15,625 total triples, 13,057 associative triples, and 2,568 non-associative triples. Exactly 504 of the 3,072 all-three-sign triples associate.
+
+The count follows by summing the number of positive pairs (a,c) with a + c ≤ b over middle magnitudes b = 1,...,N. It is a theorem-derived formula, not an extrapolation from the finite enumeration.
+
+## 10. Regression suite
+
+Run the implementation checks with:
+
+```bash
+python3 -m unittest discover -s tests -v
+```
+
+The suite checks commutativity, identities, multiplication associativity, distributivity, absence of zero divisors, the two-sign case, all six orders of the distinct signs over magnitudes 1 through 12, and the exact boundary. These tests are finite checks of the code; the general result is established by the written proof.
