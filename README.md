@@ -1,15 +1,18 @@
 # Pleccative Number Theory v1.0
 
-An experimental algebra built from three cyclic signs and positive integer magnitudes. This repository publishes its definitions, proof notes, computational evidence, and open research problems.
+An experimental algebra built from three cyclic signs and positive integer magnitudes. This repository publishes its definitions, proof notes, computational evidence, interactive visuals, and open research problems.
 
 > **Status:** Explicitly defined model; exploratory project. This is not a claim that the structure is a new branch of established number theory, and repository search is not proof of originality.
 
 ## Start here
 
+- [Interactive algebra explorer](index.html) — calculate operations, compare associativity bracketings, and explore the magnitude-8 associativity map.
 - [The v1.0 explanatory report](docs/PLECCATIVE_NUMBER_THEORY_V1.md)
 - [Stage 1 computational results](pleccative_results.md)
 - [Runnable exhaustive sandbox](pleccative_sandbox.py)
 - [Research roadmap](ROADMAP.md)
+
+The explorer is a single dependency-free HTML file. Open it directly in a modern browser, or serve this repository through GitHub Pages to use it as a website.
 
 ## Stage 1 highlights
 
