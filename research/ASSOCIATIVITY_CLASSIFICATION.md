@@ -96,7 +96,9 @@ The cases in each display are mutually exclusive and exhaustive for positive \(a
   L=s[a-b-c],\qquad R=s[a-|b-c|].
   \]
   These magnitudes differ because \(b+c>|b-c|\).
-- In the remaining case, \(a\le b+c\), \(b<a+c\), and \(c\le a+b\). These inequalities imply \(c\ge|a-b|\). If equality holds, then \(a=b+c\) (the alternative \(b=a+c\) is excluded by the assumption), so \(L=0\) while \(R\ne0\). If \(c>|a-b|\), then \(L\) is a nonzero element with sign \(u\). The right expression is either zero when \(c=a+b\), or a nonzero element with sign \(s\) when \(c<a+b\). In either case \(L\ne R\).
+- In the remaining case, \(a\le b+c\), \(b<a+c\), and \(c\le a+b\). These inequalities imply \(c\ge|a-b|\). If equality holds, then \(a=b+c\) (the alternative \(b=a+c\) is excluded by the assumption), so \(L=0\). To see that \(R\ne0\), split according to the comparison of \(b\) and \(c\): if \(b=c\), then \(t[b]\oplus u[c]=0\) and \(R=s[a]\); if \(b>c\), then the inner sum is \(t[b-c]\) and \(a=b+c>b-c\), so \(R=s[2c]\); if \(c>b\), then the inner sum is \(u[c-b]\) and \(a=b+c>c-b\), so \(R=s[2b]\). All three results are nonzero.
+
+  If \(c>|a-b|\), then \(L\) is a nonzero element with sign \(u\). If \(c=a+b\), the right bracketing is zero. If \(c<a+b\), the inequalities \(b<a+c\) and \(c<a+b\) imply \(a>|b-c|\), so the right bracketing is nonzero with sign \(s\). In either case \(L\ne R\), because the outputs are either zero versus nonzero or have distinct signs.
 
 Thus \(L=R\) is impossible when \(b<a+c\). Combining both directions proves the criterion.
 
