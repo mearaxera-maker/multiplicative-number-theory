@@ -1,5 +1,7 @@
 # Pleccative Number Theory
 
+![Pleccative — three signs, one precise boundary](social-preview.svg)
+
 ### A three-sign algebra with non-associative addition and distributive multiplication.
 
 Pleccative is an explicitly defined algebraic model built from a cyclic group of three sign labels and positive-integer magnitudes. Its addition is commutative but non-associative. Its multiplication is a commutative monoid operation that distributes over addition.
@@ -8,7 +10,7 @@ The central question is no longer merely *whether* associativity fails. We now h
 
 [**Open the research site →**](index.html) · [Explore the model](model.html) · [Read the theorem](theorem.html) · [Try worked examples](examples.html)
 
-The site now has dedicated pages for the [model](model.html), [theorem](theorem.html), [worked examples](examples.html), [computational evidence](evidence.html), [related literature](related-work.html), [formalization plan](formalization.html), and [FAQ](faq.html).
+The site now has dedicated pages for the [model](model.html), [theorem](theorem.html), [worked examples](examples.html), [computational evidence](evidence.html), [related literature](related-work.html), [formalization plan](formalization.html), and [FAQ](faq.html). A separate [social preview artwork](social-preview.svg) is included as the source for the published PNG.
 
 ---
 
